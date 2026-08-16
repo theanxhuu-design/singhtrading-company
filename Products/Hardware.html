@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title> HARDWARE | Singh Trading Company</title>
+
+    <link rel="stylesheet"
+          href="../CSS/Products.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="product-header">
+
+    <div class="container">
+
+        <div class="product-nav">
+
+            <a href="../index.html"
+               class="logo">
+
+                <span class="logo-box">sTc</span>
+
+                <span>
+                    <b>SINGH</b>
+                    <small>TRADING COMPANY</small>
+                </span>
+
+            </a>
+
+
+            <a href="../index.html"
+               class="back-home">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                Back to Home
+
+            </a>
+
+        </div>
+
+
+        <div class="category-heading">
+
+            <div>
+
+                <span class="category-number">
+                    01 / 05
+                </span>
+
+                <h1>
+                    HARDWARE
+                </h1>
+
+                <p>
+                    Durable and reliable hardware products for construction, repair, maintenance, and industrial applications.
+                </p>
+
+            </div>
+
+
+            <div class="category-stat">
+
+                <strong id="productTotal">
+                    +100
+                </strong>
+
+                <span>
+                    PRODUCTS
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- ================= TOOLBAR ================= -->
+
+<section class="catalog-toolbar">
+
+    <div class="container toolbar-inner">
+
+
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="search"
+                id="productSearch"
+                placeholder="Search - HARDWARE">
+
+        </div>
+
+
+        <select id="sortProducts">
+
+            <option value="default">
+                Filter
+            </option>
+
+            <option value="az">
+                Name: A - Z
+            </option>
+
+            <option value="za">
+                Name: Z - A
+            </option>
+
+        </select>
+
+
+        <button
+            class="wishlist-open"
+            id="openWishlist">
+
+            <i class="fa-regular fa-heart"></i>
+
+            Wishlist
+
+            <span id="wishlistCount">
+                0
+            </span>
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PRODUCTS ================= -->
+
+<main>
+
+    <section class="catalog-section">
+
+        <div class="container">
+
+            <div class="catalog-top">
+
+                <div>
+
+                    <span class="mini-label">
+                        HARDWARE COLLECTION
+                    </span>
+
+                    <h2>
+                        Select your products
+                    </h2>
+
+                </div>
+
+                <p id="resultText">
+                    Showing products
+                </p>
+
+            </div>
+
+
+            <!-- JS PRODUCTS -->
+
+            <div
+                id="productsGrid"
+                class="products-grid">
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<!-- EMPTY WISHLIST POPUP -->
+
+<div class="empty-popup-overlay" id="emptyWishlistPopup">
+
+    <div class="empty-popup">
+
+        <button
+            class="empty-popup-close"
+            id="closeEmptyPopup">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+
+        <div class="empty-popup-icon">
+
+            <i class="fa-regular fa-heart"></i>
+
+        </div>
+
+
+        <span class="empty-popup-label">
+            YOUR WISHLIST
+        </span>
+
+
+        <h2>
+            Wishlist is Empty
+        </h2>
+
+
+        <p>
+            You haven't added any products to your wishlist yet.
+            Browse our products and add the items you want
+            to enquire about.
+        </p>
+
+
+        <button
+            class="browse-products"
+            id="browseProducts">
+
+            <i class="fa-solid fa-arrow-down"></i>
+
+            Browse Products
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ================= WISHLIST DRAWER ================= -->
+
+<div
+    class="wishlist-overlay"
+    id="wishlistOverlay">
+</div>
+
+
+<aside
+    class="wishlist-drawer"
+    id="wishlistDrawer">
+
+
+    <div class="wishlist-header">
+
+        <div>
+
+            <span>
+                YOUR SELECTION
+            </span>
+
+            <h2>
+                Wishlist
+            </h2>
+
+        </div>
+
+
+        <button id="closeWishlist">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+    </div>
+
+
+    <div
+        id="wishlistItems"
+        class="wishlist-items">
+
+    </div>
+
+
+    <div class="wishlist-footer">
+
+        <div class="wishlist-total">
+
+            <span>
+                Selected Items
+            </span>
+
+            <strong id="wishlistTotal">
+                0
+            </strong>
+
+        </div>
+
+
+        <button
+            id="sendWhatsApp"
+            class="send-whatsapp">
+
+            <i class="fa-brands fa-whatsapp"></i>
+
+            Send Wishlist on WhatsApp
+
+        </button>
+
+
+        <button
+            id="sendEmail"
+            class="send-email">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            Send Wishlist by Email
+
+        </button>
+
+
+        <button
+            id="clearWishlist"
+            class="clear-wishlist">
+
+            Clear Wishlist
+
+        </button>
+
+    </div>
+
+</aside>
+
+
+<!-- ================= TOAST ================= -->
+
+<div
+    id="toast"
+    class="toast">
+
+    Product added to wishlist
+
+</div>
+
+
+<script src="../JS/Products.js"></script>
+
+</body>
+
+</html>
